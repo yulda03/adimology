@@ -7,7 +7,7 @@ const SESSION_NAME = 'adimology_session';
 const PUBLIC_PATHS = [
   '/api/auth/verify-password',
   '/api/auth/check-password',
-  '/api/auth/set-password', // Allow initial setup
+  //'/api/auth/set-password', // Allow initial setup
 ];
 
 export async function proxy(request: NextRequest) {
